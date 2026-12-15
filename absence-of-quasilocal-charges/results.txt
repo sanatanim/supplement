@@ -1,0 +1,139 @@
+Python 3.12.16
+NumPy 2.3.5 SciPy 1.17.0 SymPy 1.14.0
+
+--- check-blocking.py ---
+block length 1, 4095 words, 21 original and 21 blocked intervals: OK
+block length 2, 4095 words, 21 original and 6 blocked intervals: OK
+block length 3, 4095 words, 21 original and 3 blocked intervals: OK
+regrouping 3-site terms and testing 4 interior matrix units: OK
+
+--- check-derivative.py ---
+384 Eq(7) exact
+
+--- check-finite-box.py ---
+152 reflection counts, lengths 1..16: exact
+1918 finite anti-diagonal cancellations: exact
+128 finite Laurent resonance evaluations with both edge terms: exact
+80 ring-to-box identities and dual residual norm checks: passed
+
+--- check-finite-moment.py ---
+(T6) 128 exact Chebyshev checks
+(T5)--(T7) 144 finite sign and pairing comparisons
+L=6, phase=-1, Hermitian=True, kernel dimension=8
+L=6, phase=-1, Hermitian=False, kernel dimension=8
+L=8, phase=-1, Hermitian=True, kernel dimension=36
+L=8, phase=-1, Hermitian=False, kernel dimension=16
+L=8, phase=1j, Hermitian=False, kernel dimension=16
+PASS 30 ring/tilt/truncation cases, 240 exact polynomial and kernel comparisons
+
+--- check-gradient.py ---
+m=2, internal=[1], dimension=11, max flux error=8.47e-16
+m=2, internal=[3], dimension=15, max flux error=3.75e-16
+m=3, internal=[0, 1], dimension=16, max flux error=6.22e-15
+m=4, internal=[1, 0], dimension=18, max flux error=3.66e-15
+m=5, internal=[2], dimension=19, max flux error=1.55e-15
+kink commutator on 3 cells, two filled left modes = 4j
+kink commutator on 4 cells, two filled left modes = 4j
+kink commutator on 5 cells, two filled left modes = 4j
+kink commutator on 6 cells, two filled left modes = 4j
+kink commutator on 7 cells, two filled left modes = 4j
+
+--- check-paths.py ---
+all adjacent order constraints, 2..8 edges: exact
+30 cuts x 60 wire lengths, cos(theta)=3/5: exact
+190 Dyck word counts and exceptional volume bounds: exact
+
+--- check-polynomial.py ---
+PASS five zero modes and one internal qubit, total dimension 64
+boundary bounds 1240
+diagonal contractions 5652
+interpolation remainders 288
+matrix coefficients 30300
+mixed Laurent identities 40
+nonzero boundary errors 505
+pure Laurent identities 180
+telescoping identities 7140
+translation bounds 3570
+
+--- check-position.py ---
+2052 Dyck inputs, 5016 lowered outputs, 4950 non-neutral window maps and 19406 allowed rewrite positions: exact
+Local clipping test L=32..1024: L times squared commutator HS norm = 128
+m=1, internal=[], dimension=4, max flux error=1.11e-16
+m=1, internal=[0], dimension=7, max flux error=5e-16
+m=1, internal=[2], dimension=11, max flux error=1.11e-15
+m=1, internal=[3], dimension=13, max flux error=3.33e-16
+m=1, internal=[0, 2], dimension=14, max flux error=7.77e-16
+
+--- check-resonance.py ---
+Ch 8: Hankel exact degree tests: 780
+Ch 9: 5 tag minors, restricted rank 6, ambient rank 7, minor 9/250, extra evaluations: 72
+Ch 28: commutator yields three-cycle in at most two steps: 5877
+PASS: exact integer and rational calculations
+
+--- check-ring-loops.py ---
+10 {'walks': 253, 'coefficient': 2816, 'closed': 92, 'orbits': 32}
+11 {'walks': 715, 'coefficient': 6644, 'closed': 197, 'orbits': 49}
+12 {'walks': 1996, 'coefficient': 17680, 'closed': 460, 'orbits': 87}
+13 {'walks': 5967, 'coefficient': 45464, 'closed': 1070, 'orbits': 137}
+14 {'walks': 17950, 'coefficient': 119104, 'closed': 2548, 'orbits': 231}
+15 {'walks': 55351, 'coefficient': 317848, 'closed': 6220, 'orbits': 369}
+16 {'walks': 176797, 'coefficient': 854928, 'closed': 15444, 'orbits': 608}
+PASS {'walks': 259029, 'coefficient': 1364484, 'closed': 26031, 'orbits': 1513}
+
+--- check-ring-paths.py ---
+orbits by (L,m): {(10, 3): 15, (11, 3): 18, (12, 3): 201, (12, 4): 18, (13, 3): 267, (13, 4): 21, (14, 3): 2362, (14, 4): 267, (14, 5): 21, (15, 3): 3390, (15, 4): 342, (15, 5): 24, (16, 3): 26800, (16, 4): 3396, (16, 5): 342, (16, 6): 24}
+rewrites by source: {'U0': 37508, 'U1': 43827, 'UU0': 635759, 'UU1': 110660, 'UUWW': 37508, 'UW': 85741}
+PASS 37508 paths, 951003 rewrites, 16 translated endpoints
+
+--- check-ring-trace.py ---
+L N D words closed_paths trace_a1 trace_a1/L
+6 4 2 18 24 384 64
+7 5 2 28 42 672 96
+7 4 3 21 21 588 84
+8 6 2 40 64 1024 128
+8 5 3 48 96 2688 336
+9 7 2 54 90 1440 160
+9 6 3 90 243 6804 756
+9 5 4 36 36 1440 160
+10 8 2 70 120 1920 192
+10 7 3 150 480 13440 1344
+10 6 4 100 320 12800 1280
+11 9 2 88 154 2464 224
+11 8 3 231 825 23100 2100
+11 7 4 220 1188 47520 4320
+11 6 5 55 55 2860 260
+12 10 2 108 192 3072 256
+12 9 3 336 1296 36288 3024
+12 8 4 420 3072 122880 10240
+12 7 5 180 960 49920 4160
+13 11 2 130 234 3744 288
+13 10 3 468 1911 53508 4116
+13 9 4 728 6500 260000 20000
+13 8 5 455 5265 273780 21060
+13 7 6 78 78 4992 384
+OK 24 cases, 4152 words, 23266 closed paths
+
+--- check-transfer.py ---
+4 edges, 24 orders, 14 modes, 32 cases: exact transfer identity
+absolute amplitudes: 7015/34476
+
+--- finite_checks.py ---
+8,27 cut 1 instances 57 matrix dimensions 4 38
+8,27 cut 2 instances 57 matrix dimensions 6 40
+8,27 cut 3 instances 57 matrix dimensions 8 42
+8,27 cut 5 instances 57 matrix dimensions 12 46
+8,27 cut 7 instances 57 matrix dimensions 16 46
+cyclicity: rank H and rank Krylov reach N-1 mod 1000003 in 285 intervals, 285 evaluations
+7 n=  64 w= 6 words=  64 max|ratio-1|=0.273406 max_low_ratio=0.923447
+7 n= 256 w= 8 words= 256 max|ratio-1|=0.137055 max_low_ratio=0.613922
+7 n=1024 w=10 words=1024 max|ratio-1|=0.0597794 max_low_ratio=0.241234
+7 n=4096 w=12 words=4096 max|ratio-1|=0.022814 max_low_ratio=0.0727851
+7 end segment parity, ordered pairs and left/right traces: 520
+
+--- independent.py ---
+3.12.16 2.3.5 1.17.0 1.14.0
+10,27 sensor lengths 2..20, critical values counted with lengths: 380
+ common critical values in 171 pairs: 0
+15 physical odd single-cell tests: 8 max residual: 0.0
+17 exchange with occupied, empty and zero modes: 1008 rational equalities
+27 trace including momentum phase: 25 size/count pairs, 255 momenta, max relative residual: 4e-16
